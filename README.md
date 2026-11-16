@@ -36,7 +36,7 @@ Kendi tarzını yansıt! En fazla 8 MB boyutunda bir PNG dosyası kullanarak hem
 💙 YaSaNN Client — Hızını hisset, tarzını yansıt, sahada farkını göster!
 
 ⚽ Sadece bir client değil, kendi oyun deneyimin! 🔥
-https://github.com/omaryasannn/YaSaNN-Haxball-Client/releases/tag/YaSaNN-Client-0.3
+(https://github.com/omaryasannn/YaSaNN-Haxball-Client/releases/tag/YaSaNN-Client-0.4)
 indirme linki.
 Englisih
 # YaSaNN-Haxball-Client
